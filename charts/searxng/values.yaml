@@ -11,6 +11,7 @@ image:
   # This sets the pull policy for images.
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
+  # see: https://github.com/searxng/searxng/pkgs/container/searxng
   tag: ""
 
 # This is for the secrets for pulling an image from a private repository more information can be found here: https://kubernetes.io/docs/tasks/configure-pod-container/pull-image-private-registry/
@@ -225,6 +226,7 @@ settings:
       - html
   server:
     limiter: false
+    bind_address: "0.0.0.0"
   ui: {}
   # valkey:
   #   username: username
