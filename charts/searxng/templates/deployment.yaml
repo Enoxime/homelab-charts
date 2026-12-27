@@ -87,6 +87,9 @@ spec:
               mountPath: /var/cache/searxng
             - name: {{ include "searxng.fullname" . }}-tmp
               mountPath: /tmp
+            - name: templates
+              mountPath: /etc/searxng/limiter.toml
+              subPath: limiter.toml.template
           {{- with .Values.volumeMounts }}
             {{- toYaml . | nindent 12 }}
           {{- end }}
