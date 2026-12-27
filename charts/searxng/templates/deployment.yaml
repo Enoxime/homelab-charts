@@ -87,8 +87,6 @@ spec:
               mountPath: /var/cache/searxng
             - name: {{ include "searxng.fullname" . }}-tmp
               mountPath: /tmp
-            - name: {{ include "searxng.fullname" . }}-certs
-              mountPath: /etc/ssl/certs
           {{- with .Values.volumeMounts }}
             {{- toYaml . | nindent 12 }}
           {{- end }}
@@ -116,9 +114,6 @@ spec:
             sizeLimit: {{ .Values.persistence.cache.size }}
           {{- end }}
         - name: {{ include "searxng.fullname" . }}-tmp
-          emptyDir:
-            sizeLimit: 10Mi
-        - name: {{ include "searxng.fullname" . }}-certs
           emptyDir:
             sizeLimit: 10Mi
       {{- with .Values.volumes }}
