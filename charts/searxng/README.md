@@ -1,0 +1,97 @@
+# searxng
+
+![Version: 0.1.1](https://img.shields.io/badge/Version-0.1.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2026.12.26-34c191342](https://img.shields.io/badge/AppVersion-2026.12.26--34c191342-informational?style=flat-square)
+
+A Helm chart for Kubernetes
+
+## Values
+
+| Key | Type | Default | Description |
+|-----|------|---------|-------------|
+| affinity | object | `{}` |  |
+| autoscaling.enabled | bool | `false` |  |
+| autoscaling.maxReplicas | int | `100` |  |
+| autoscaling.minReplicas | int | `1` |  |
+| autoscaling.targetCPUUtilizationPercentage | int | `80` |  |
+| fullnameOverride | string | `""` |  |
+| httpRoute | object | `{"annotations":{},"enabled":false,"hostnames":["chart-example.local"],"parentRefs":[{"name":"gateway","sectionName":"http"}],"rules":[{"matches":[{"path":{"type":"PathPrefix","value":"/headers"}}]}]}` | Expose the service via gateway-api HTTPRoute Requires Gateway API resources and suitable controller installed within the cluster (see: https://gateway-api.sigs.k8s.io/guides/) |
+| image.pullPolicy | string | `"IfNotPresent"` |  |
+| image.repository | string | `"ghcr.io/searxng/searxng"` |  |
+| image.tag | string | `""` |  |
+| imagePullSecrets | list | `[]` |  |
+| ingress.annotations | object | `{}` |  |
+| ingress.className | string | `""` |  |
+| ingress.enabled | bool | `false` |  |
+| ingress.hosts[0].host | string | `"chart-example.local"` |  |
+| ingress.hosts[0].paths[0].path | string | `"/"` |  |
+| ingress.hosts[0].paths[0].pathType | string | `"ImplementationSpecific"` |  |
+| ingress.tls | list | `[]` |  |
+| limiter.blockIp | list | `[]` |  |
+| limiter.enabled | bool | `false` |  |
+| limiter.filterLinkLocal | bool | `false` |  |
+| limiter.ipv4Prefix | int | `32` |  |
+| limiter.ipv6Prefix | int | `48` |  |
+| limiter.linkToken | bool | `false` |  |
+| limiter.passIp | list | `[]` |  |
+| limiter.passSearxngOrg | bool | `true` |  |
+| limiter.trustedProxies | list | `[]` |  |
+| livenessProbe.httpGet.path | string | `"/"` |  |
+| livenessProbe.httpGet.port | string | `"http"` |  |
+| nameOverride | string | `""` |  |
+| nodeSelector | object | `{}` |  |
+| persistence.cache.accessMode | string | `"ReadWriteOnce"` |  |
+| persistence.cache.annotations | object | `{}` |  |
+| persistence.cache.claimName | string | `""` |  |
+| persistence.cache.enabled | bool | `false` |  |
+| persistence.cache.labels | object | `{}` |  |
+| persistence.cache.size | string | `"1Gi"` |  |
+| persistence.cache.storageClass | string | `""` |  |
+| podAnnotations | object | `{}` |  |
+| podLabels | object | `{}` |  |
+| podSecurityContext | object | `{}` |  |
+| readinessProbe.httpGet.path | string | `"/"` |  |
+| readinessProbe.httpGet.port | string | `"http"` |  |
+| replicaCount | int | `1` |  |
+| resources | object | `{}` |  |
+| securityContext | object | `{}` |  |
+| service.port | int | `8080` |  |
+| service.type | string | `"ClusterIP"` |  |
+| serviceAccount.annotations | object | `{}` |  |
+| serviceAccount.automount | bool | `true` |  |
+| serviceAccount.create | bool | `true` |  |
+| serviceAccount.name | string | `""` |  |
+| settings.brand | object | `{}` |  |
+| settings.engines.add | list | `[]` |  |
+| settings.engines.keepOnly | list | `[]` |  |
+| settings.engines.remove | list | `[]` |  |
+| settings.general.contact_url | bool | `false` |  |
+| settings.general.debug | bool | `false` |  |
+| settings.general.donation_url | bool | `false` |  |
+| settings.general.enable_metrics | bool | `true` |  |
+| settings.general.privacypolicy_url | bool | `false` |  |
+| settings.openMetrics | object | `{}` |  |
+| settings.search.autocomplete | string | `""` |  |
+| settings.search.ban_time_on_fail | int | `5` |  |
+| settings.search.default_lang | string | `""` |  |
+| settings.search.favicon_resolver | string | `""` |  |
+| settings.search.formats[0] | string | `"html"` |  |
+| settings.search.max_ban_time_on_fail | int | `120` |  |
+| settings.search.max_page | int | `0` |  |
+| settings.search.safe_search | int | `0` |  |
+| settings.search.suspended_times.SearxEngineAccessDenied | int | `86400` |  |
+| settings.search.suspended_times.SearxEngineCaptcha | int | `86400` |  |
+| settings.search.suspended_times.SearxEngineTooManyRequests | int | `3600` |  |
+| settings.search.suspended_times.cf_SearxEngineAccessDenied | int | `86400` |  |
+| settings.search.suspended_times.cf_SearxEngineCaptcha | int | `1296000` |  |
+| settings.search.suspended_times.recaptcha_SearxEngineCaptcha | int | `604800` |  |
+| settings.secretKey | object | `{}` |  |
+| settings.server.bind_address | string | `"0.0.0.0"` |  |
+| settings.server.limiter | bool | `false` |  |
+| settings.ui | object | `{}` |  |
+| settings.valkey | object | `{}` |  |
+| tolerations | list | `[]` |  |
+| volumeMounts | list | `[]` |  |
+| volumes | list | `[]` |  |
+
+----------------------------------------------
+Autogenerated from chart metadata using [helm-docs v1.15.0](https://github.com/norwoodj/helm-docs/releases/v1.15.0)

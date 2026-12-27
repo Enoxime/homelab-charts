@@ -69,7 +69,7 @@ data:
       url: valkey://{{ .Values.settings.valkey.host }}:{{ .Values.settings.valkey.port }}/0
       {{- end }}
     {{- end }}
-  
+
 {{- if .Values.limiter.enabled }}
   limiter.toml.template: |
     [botdetection]

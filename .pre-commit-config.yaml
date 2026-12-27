@@ -32,7 +32,7 @@ repos:
   #         - --ignore
   #         - charts
   - repo: https://github.com/norwoodj/helm-docs
-    rev: v1.14.2
+    rev: v1.17.0-rc1
     hooks:
       - id: helm-docs
         args:
