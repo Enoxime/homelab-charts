@@ -106,6 +106,17 @@ entries:
   searxng:
   - apiVersion: v2
     appVersion: 2026.12.26-34c191342
+    created: "2026-12-27T17:28:51.014629432Z"
+    description: A Helm chart for Kubernetes
+    digest: 73b856e2561af922873aa7d3ae968efb869c0a96a1e5201c31ef4ffb8ad8880f
+    icon: https://github.com/searxng/searxng/blob/master/searx/static/themes/simple/img/favicon.png?raw=true
+    name: searxng
+    type: application
+    urls:
+    - https://github.com/Enoxime/homelab-charts/releases/download/searxng-0.1.2/searxng-0.1.2.tgz
+    version: 0.1.2
+  - apiVersion: v2
+    appVersion: 2026.12.26-34c191342
     created: "2026-12-27T03:30:48.129365582Z"
     description: A Helm chart for Kubernetes
     digest: 569646a42f905ca1780f8ba5afed81830377ecbdb50e99183cff414a626b84a4
@@ -137,4 +148,4 @@ entries:
     urls:
     - https://github.com/Enoxime/homelab-charts/releases/download/tranga-0.1.0/tranga-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-27T03:30:48.129379059Z"
+generated: "2026-12-27T17:28:51.014669106Z"
